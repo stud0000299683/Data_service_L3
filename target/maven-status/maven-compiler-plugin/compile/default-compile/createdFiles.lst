@@ -1,0 +1,13 @@
+ru\chamortsev\data\api\StudentDataApi.class
+ru\chamortsev\data\service\data\UserEventRepository.class
+ru\chamortsev\data\service\DataServiceApplication.class
+ru\chamortsev\data\model\StudentDataCreateRequest.class
+ru\chamortsev\data\service\data\Student.class
+ru\chamortsev\data\service\data\UserEvent.class
+ru\chamortsev\data\service\controller\StudentController.class
+ru\chamortsev\data\service\data\StudentRepository.class
+ru\chamortsev\data\api\UserEventApi.class
+ru\chamortsev\data\api\ApiUtil.class
+ru\chamortsev\data\model\UserEventResponse.class
+ru\chamortsev\data\model\StudentDataResponse.class
+ru\chamortsev\data\service\controller\UserEventController.class

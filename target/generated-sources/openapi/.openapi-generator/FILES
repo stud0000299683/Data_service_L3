@@ -1,0 +1,9 @@
+.openapi-generator-ignore
+README.md
+pom.xml
+src/main/java/ru/chamortsev/data/api/ApiUtil.java
+src/main/java/ru/chamortsev/data/api/StudentDataApi.java
+src/main/java/ru/chamortsev/data/api/UserEventApi.java
+src/main/java/ru/chamortsev/data/model/StudentDataCreateRequest.java
+src/main/java/ru/chamortsev/data/model/StudentDataResponse.java
+src/main/java/ru/chamortsev/data/model/UserEventResponse.java

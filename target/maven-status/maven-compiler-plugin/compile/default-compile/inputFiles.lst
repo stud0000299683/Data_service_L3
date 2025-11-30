@@ -1,0 +1,13 @@
+C:\Projects\Java\RKSP\Lab3\data-service\src\main\java\ru\chamortsev\data\service\controller\StudentController.java
+C:\Projects\Java\RKSP\Lab3\data-service\src\main\java\ru\chamortsev\data\service\controller\UserEventController.java
+C:\Projects\Java\RKSP\Lab3\data-service\src\main\java\ru\chamortsev\data\service\data\Student.java
+C:\Projects\Java\RKSP\Lab3\data-service\src\main\java\ru\chamortsev\data\service\data\StudentRepository.java
+C:\Projects\Java\RKSP\Lab3\data-service\src\main\java\ru\chamortsev\data\service\data\UserEvent.java
+C:\Projects\Java\RKSP\Lab3\data-service\src\main\java\ru\chamortsev\data\service\data\UserEventRepository.java
+C:\Projects\Java\RKSP\Lab3\data-service\src\main\java\ru\chamortsev\data\service\DataServiceApplication.java
+C:\Projects\Java\RKSP\Lab3\data-service\target\generated-sources\openapi\src\main\java\ru\chamortsev\data\api\ApiUtil.java
+C:\Projects\Java\RKSP\Lab3\data-service\target\generated-sources\openapi\src\main\java\ru\chamortsev\data\api\StudentDataApi.java
+C:\Projects\Java\RKSP\Lab3\data-service\target\generated-sources\openapi\src\main\java\ru\chamortsev\data\api\UserEventApi.java
+C:\Projects\Java\RKSP\Lab3\data-service\target\generated-sources\openapi\src\main\java\ru\chamortsev\data\model\StudentDataCreateRequest.java
+C:\Projects\Java\RKSP\Lab3\data-service\target\generated-sources\openapi\src\main\java\ru\chamortsev\data\model\StudentDataResponse.java
+C:\Projects\Java\RKSP\Lab3\data-service\target\generated-sources\openapi\src\main\java\ru\chamortsev\data\model\UserEventResponse.java
